@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sissi Athirah Syahira — Performance Marketing</title>
+<meta name="description" content="Sissi Athirah Syahira, Performance Marketing Specialist. Paid acquisition, analytics and experimentation across Google, Meta and TikTok Ads in APAC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, cinematic, quietly premium
+   IDEA: a streaming title page; the career is the feature presentation
+   PICTURE: a spotlit billboard with a glowing growth curve, letterbox bars framing the screen
+   COLOUR and TYPE: near-black, off-white, one cinema red; Bebas Neue titles, Inter body
+   LAYOUT: billboard, ranked top-results row, seasons, poster row, toolkit, end credits */
+:root{color-scheme:dark;--bg:#0b0b0c;--bg2:#141416;--card:#1c1c1f;--line:#2a2a2e;--ink:#f3f1ee;--mute:#a7a3a0;--red:#d7263d;--red2:#ff4d5e;--bar:clamp(14px,3.2vh,34px)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 'Inter',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.bebas{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.02}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding:clamp(36px,5vw,72px) 0}
+.row-title{font-size:clamp(26px,3vw,36px);margin-bottom:18px;display:flex;align-items:baseline;gap:14px}
+.row-title small{font:500 14px 'Inter',sans-serif;color:var(--mute);letter-spacing:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- Letterbox bars + grain -->
+<style>
+.lb{position:fixed;left:0;right:0;height:var(--bar);background:#000;z-index:60;pointer-events:none}
+.lb.t{top:0}.lb.b{bottom:0}
+.grain{position:fixed;inset:-50%;z-index:59;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1s steps(4) infinite}
+@keyframes grain{25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+/* intro */
+#intro{position:fixed;inset:0;z-index:100;background:#000;display:grid;place-items:center;transition:opacity .6s .2s}
+#intro.done{opacity:0;pointer-events:none}
+#intro .mark{font-family:'Bebas Neue',sans-serif;font-size:clamp(60px,14vw,180px);color:var(--red);letter-spacing:.04em;
+  animation:zoom 1.6s cubic-bezier(.2,.7,.2,1) forwards;text-shadow:0 0 40px rgba(215,38,61,.55)}
+#intro .sub{position:absolute;bottom:22%;font-size:13px;letter-spacing:.35em;color:var(--mute);text-transform:uppercase;animation:fade 1.4s .3s both}
+@keyframes zoom{0%{transform:scale(.7);opacity:0;filter:blur(6px)}35%{opacity:1;filter:blur(0)}100%{transform:scale(1.08)}}
+@keyframes fade{from{opacity:0}}
+</style>
+<div id="intro" aria-hidden="true"><div class="mark">PORTFOLIO</div><div class="sub">A performance marketing feature</div></div>
+<div class="lb t"></div><div class="lb b"></div><div class="grain"></div>
+
+<!-- Nav -->
+<style>
+nav{position:fixed;top:var(--bar);left:0;right:0;z-index:50;transition:background .3s}
+nav.solid{background:rgba(11,11,12,.92);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:30px;color:var(--red);letter-spacing:.05em}
+.links{display:flex;gap:22px;font-size:14px;color:#ddd}
+.links a:hover{color:#fff}
+.nav-cta{margin-left:auto;font-size:14px;font-weight:600;border:1px solid #555;padding:7px 14px;border-radius:4px}
+.nav-cta:hover{border-color:#fff}
+@media(max-width:760px){.links{display:none}}
+</style>
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="logo">PORTFOLIO</a>
+  <div class="links"><a href="#about">Executive Summary</a><a href="#seasons">Work Experience</a><a href="#education">Education</a><a href="#toolkit">Core Competencies</a><a href="#credits">Contact</a></div>
+  <a class="nav-cta" href="#credits">Hire me</a>
+</div></nav>
+
+<!-- Billboard -->
+<style>
+.bill{position:relative;min-height:min(92vh,860px);display:flex;align-items:center;overflow:hidden;padding-top:calc(var(--bar) + 64px)}
+.bill-art{position:absolute;inset:0;z-index:0}
+.bill-art svg{width:100%;height:100%;display:block}
+.bill::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,11,12,.85) 34%,rgba(11,11,12,0) 70%),linear-gradient(0deg,var(--bg) 0%,rgba(11,11,12,0) 30%)}
+.bill .wrap{position:relative;z-index:2;width:100%}
+.tag-n{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.25em;color:#ddd;text-transform:uppercase}
+.tag-n b{color:var(--red);font-family:'Bebas Neue';font-size:26px;letter-spacing:.04em}
+.bill h1{font-size:clamp(56px,10vw,128px);margin:10px 0 6px;max-width:9ch;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:15px;color:#ddd;margin:8px 0 16px}
+.meta .hi{color:#46d369;font-weight:700}
+.meta .box{border:1px solid #777;padding:0 6px;font-size:12px;border-radius:2px}
+.logline{max-width:560px;font-size:clamp(16px,1.6vw,19px);color:#e6e3df}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:5px;font-weight:700;font-size:16px;transition:transform .15s,background .2s}
+.btn svg{width:22px;height:22px}
+.btn.play{background:#fff;color:#000}.btn.play:hover{background:#ddd}
+.btn.info{background:rgba(109,109,110,.6);color:#fff}.btn.info:hover{background:rgba(109,109,110,.4)}
+.btn:active{transform:scale(.97)}
+@media(max-width:600px){.bill::after{background:linear-gradient(0deg,var(--bg) 8%,rgba(11,11,12,.75) 60%,rgba(11,11,12,.35))}.bill{align-items:flex-end;padding-bottom:30px}}
+</style>
+<header class="bill" id="top">
+  <div class="bill-art" aria-hidden="true">
+    <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <radialGradient id="spot" cx="72%" cy="38%" r="55%"><stop offset="0" stop-color="#5a0f19"/><stop offset=".45" stop-color="#26090e"/><stop offset="1" stop-color="#0b0b0c"/></radialGradient>
+        <linearGradient id="curve" x1="0" x2="1"><stop offset="0" stop-color="#d7263d" stop-opacity="0"/><stop offset=".5" stop-color="#d7263d"/><stop offset="1" stop-color="#ffb3ba"/></linearGradient>
+        <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7263d" stop-opacity=".35"/><stop offset="1" stop-color="#d7263d" stop-opacity="0"/></linearGradient>
+        <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <rect width="1600" height="900" fill="url(#spot)"/>
+      <polygon points="1130,0 1250,0 1500,900 880,900" fill="url(#beam)"/>
+      <g stroke="#ffffff" stroke-opacity=".06">
+        <line x1="700" y1="200" x2="1600" y2="200"/><line x1="700" y1="350" x2="1600" y2="350"/><line x1="700" y1="500" x2="1600" y2="500"/><line x1="700" y1="650" x2="1600" y2="650"/>
+      </g>
+      <g id="bars" fill="#ffffff" fill-opacity=".07"></g>
+      <path d="M640 760 C 820 740, 900 700, 1000 640 S 1160 520, 1240 430 S 1400 230, 1600 140 L1600 900 L640 900Z" fill="url(#fill)"/>
+      <path class="draw" d="M640 760 C 820 740, 900 700, 1000 640 S 1160 520, 1240 430 S 1400 230, 1600 140" fill="none" stroke="url(#curve)" stroke-width="5" filter="url(#glow)"/>
+      <circle cx="1240" cy="430" r="9" fill="#fff" filter="url(#glow)"/>
+      <text x="1262" y="420" fill="#fff" font-family="Bebas Neue, sans-serif" font-size="54">20x ROAS</text>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="tag-n"><b>S</b> Original series</div>
+    <h1>Sissi Athirah Syahira</h1>
+    <div class="meta"><span class="hi">Performance Marketing Specialist</span><span>2023–Now</span><span class="box">SEA</span><span>3 years</span><span class="box">Google · Meta · TikTok</span></div>
+    <p class="logline">A performance marketer turns messy cross-channel data into tests that move the numbers, across healthcare, regenerative medicine, public-sector, travel, manufacturing, B2B and B2C brands.</p>
+    <div class="btns">
+      <a class="btn play" href="https://drive.google.com/file/d/1JwKCkdfYauvI-PVT-f3ixbBBsNO1aaon/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg>View portfolio</a>
+      <a class="btn info" href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.5"/></svg>More info</a>
+    </div>
+  </div>
+</header>
+
+<!-- About -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.about p{color:#dcd8d4;font-size:17px;max-width:66ch}
+.about p+p{margin-top:14px}
+.facts{font-size:15px;color:var(--mute);display:grid;gap:10px;align-content:start}
+.facts span{color:var(--ink)}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <h2 class="row-title">Executive Summary</h2>
+    <p>Performance Marketing Specialist with 3 years of SEA experience in paid user acquisition, campaign analytics and experimentation across Google, Meta and TikTok Ads, across B2B, healthcare, regenerative medicine, public-sector and travel brands. Delivered up to 20x ROAS, +116% new customer acquisition and +64.1% MQL growth by turning cross-channel data into testable optimizations.</p>
+    <p>Hands-on experience in basic SEO, content strategy, CRM automation (GoHighLevel), content production, reporting automation, social listening, e-commerce and email marketing.</p>
+  </div>
+  <div class="facts">
+    <div>Based in: <span>Indonesia, working remotely across Southeast Asia</span></div>
+    <div>Channels: <span>Google Ads, Meta Ads, TikTok Ads</span></div>
+    <div>Industries: <span>Healthcare, regenerative medicine, public sector, travel, manufacturing</span></div>
+    <div>Languages: <span>English (TOEFL 593), Bahasa Indonesia</span></div>
+  </div>
+</div></section>
+
+<!-- Top results -->
+<style>
+.rail-wrap{position:relative}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:none}
+.arrow{position:absolute;top:0;bottom:14px;width:44px;border:0;background:rgba(11,11,12,.7);color:#fff;font-size:30px;cursor:pointer;z-index:3;opacity:0;transition:opacity .2s}
+.rail-wrap:hover .arrow{opacity:1}
+.arrow.l{left:-8px}.arrow.r{right:-8px}
+.arrow:focus-visible{opacity:1;outline:2px solid #fff}
+.top{display:flex;align-items:flex-end;width:280px;height:170px}
+.top .rank{font-family:'Bebas Neue';font-size:190px;line-height:.78;color:var(--bg);-webkit-text-stroke:3px #595959;margin-right:-18px;position:relative;z-index:1}
+.top .tile{width:180px;height:170px;border-radius:6px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(160deg,#2a0c11,#16090b 60%,#0f0f10);border:1px solid #33171c;transition:transform .25s,border-color .25s}
+.top:hover .tile{transform:scale(1.05);border-color:var(--red)}
+.tile .num{font-family:'Bebas Neue';font-size:52px;line-height:1;color:#fff}
+.tile .what{font-size:13.5px;color:#cfcac6;line-height:1.35}
+.tile .src{font-size:11.5px;color:var(--mute)}
+</style>
+<section class="band" id="results" style="padding-top:0"><div class="wrap">
+  <h2 class="row-title">Key Results <small>Google Ads &amp; Meta Ads</small></h2>
+  <div class="rail-wrap">
+    <button class="arrow l" aria-label="Scroll left">‹</button>
+    <div class="rail" id="topRail"></div>
+    <button class="arrow r" aria-label="Scroll right">›</button>
+  </div>
+</div></section>
+
+<!-- Seasons -->
+<style>
+.seasons-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px}
+.picker{display:flex;gap:8px}
+.picker button{height:44px;padding:0 18px;border-radius:4px;border:1px solid #555;background:var(--bg2);color:#ddd;font:600 14px 'Inter';cursor:pointer}
+.picker button[aria-selected=true]{background:#fff;color:#000;border-color:#fff}
+.picker button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.season-info{margin-bottom:10px}
+.season-info h3{font-size:clamp(28px,3vw,38px)}
+.season-info .muted{color:var(--mute);font-size:14.5px}
+.ep{display:grid;grid-template-columns:44px 150px minmax(0,1fr);gap:20px;align-items:center;padding:20px 16px;border-bottom:1px solid var(--line);border-radius:6px;transition:background .2s}
+.ep:hover{background:var(--bg2)}
+.ep .n{font-size:24px;color:var(--mute);text-align:center}
+.ep .thumb{height:84px;border-radius:5px;display:grid;place-items:center;font-family:'Bebas Neue';font-size:22px;letter-spacing:.04em;text-align:center;padding:8px;line-height:1.05;
+  background:linear-gradient(135deg,var(--c1),var(--c2));border:1px solid rgba(255,255,255,.08)}
+.ep h4{font-size:16px;font-weight:700;margin-bottom:4px}
+.ep p{font-size:14.5px;color:#bcb7b3}
+@media(max-width:600px){.ep{grid-template-columns:110px minmax(0,1fr);gap:14px;padding:16px 4px}.ep .n{display:none}.ep .thumb{height:70px;font-size:18px}}
+</style>
+<section class="band" id="seasons"><div class="wrap">
+  <div class="seasons-head">
+    <h2 class="row-title" style="margin:0">Work Experience</h2>
+    <div class="picker" role="tablist" aria-label="Choose season">
+      <button role="tab" id="tab-2" aria-selected="true" data-s="2">Season 2</button>
+      <button role="tab" id="tab-1" aria-selected="false" data-s="1">Season 1</button>
+    </div>
+  </div>
+  <div id="season"></div>
+</div></section>
+
+<!-- Industries posters -->
+<style>
+.poster{width:210px;height:310px;border-radius:6px;position:relative;overflow:hidden;cursor:default;transition:transform .3s;border:1px solid rgba(255,255,255,.06);background:linear-gradient(170deg,var(--c1),var(--c2) 70%)}
+.poster:hover,.poster:focus-within{transform:scale(1.04)}
+.poster svg{position:absolute;inset:0;width:100%;height:62%;opacity:.9}
+.poster .pt{position:absolute;left:14px;right:14px;bottom:14px}
+.poster .pt h3{font-size:30px;line-height:.95}
+.poster .pt p{font-size:13px;color:#e4dfdb;margin-top:8px;line-height:1.4}
+.poster .badge{position:absolute;top:10px;left:12px;font-family:'Bebas Neue';color:var(--red2);font-size:20px}
+</style>
+<section class="band" id="industries" style="padding-top:0"><div class="wrap">
+  <h2 class="row-title">Industries</h2>
+  <div class="rail-wrap">
+    <button class="arrow l" aria-label="Scroll left">‹</button>
+    <div class="rail" id="posterRail"></div>
+    <button class="arrow r" aria-label="Scroll right">›</button>
+  </div>
+</div></section>
+
+<!-- Toolkit + origin -->
+<style>
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.kit-card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:22px}
+.kit-card h3{font-size:24px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:13px;padding:5px 11px;border-radius:999px;background:#222226;color:#e6e2de;border:1px solid #303035}
+.origin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.origin .kit-card p{font-size:15px;color:#c9c4c0}
+.origin .kit-card .muted{color:var(--mute);font-size:13.5px;margin-bottom:8px}
+.cert{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cert:last-child{border:0}
+.cert span{color:var(--red2);white-space:nowrap;font-weight:600;font-size:14px}
+.cert:hover span{color:#fff}
+@media(max-width:900px){.kit{grid-template-columns:1fr}.origin{grid-template-columns:1fr}}
+</style>
+<section class="band" id="toolkit" style="padding-top:0"><div class="wrap">
+  <h2 class="row-title">Core Competencies &amp; Languages</h2>
+  <div class="kit" id="kit"></div>
+  <div class="origin" id="education">
+    <div class="kit-card">
+      <h3>Education</h3>
+      <h4 style="font-size:16px">IPB University — Bogor, West Java, Indonesia</h4>
+      <div class="muted">Bachelor of Aquatic Resources Management (GPA: 3.68 / 4.00) · October 2019 – August 2023</div>
+      <p><b>Qualitative Research Thesis:</b> Analysis of Unreported Fisheries Data in Labuan Landing Port, Banten.</p>
+      <p style="margin-top:10px"><b>Himpunan Mahasiswa MSP IPB, Media &amp; Communication Staff, 2020–2022:</b> Led multi-channel brand communications across social media, podcasts, press releases and external partnerships to expand event reach. Coordinated content planning, task delegation and campaign execution. Promoted organizational events through targeted marketing campaigns, increasing attendance and online reach, and served as liaison for event collaborations and partnership announcements.</p>
+    </div>
+    <div class="kit-card">
+      <h3>Certifications</h3>
+      <a class="cert" href="https://coursera.org/share/6bf52514f3cec0f75a109c540fae48ac" target="_blank" rel="noopener">Coursera: Google Digital Marketing &amp; E-commerce Professional Certificate<span>View ›</span></a>
+      <a class="cert" href="https://drive.google.com/file/d/1IJkED37SFRH5yKkMxPMIIADOQC49dFna/view?usp=sharing" target="_blank" rel="noopener">Semrush Academy: Meta Ads Mastery<span>View ›</span></a>
+      <a class="cert" href="https://drive.google.com/drive/folders/1p0uIBFivn7PBhU7X7ckIrnZ3D1zAdPRf?usp=sharing" target="_blank" rel="noopener">All certificates<span>Open ›</span></a>
+    </div>
+  </div>
+</div></section>
+
+<!-- End credits / contact -->
+<style>
+.credits{text-align:center;padding:clamp(60px,9vw,120px) 0 calc(var(--bar) + 60px);background:radial-gradient(60% 70% at 50% 40%,#2a0b10 0%,var(--bg) 70%)}
+.credits .k{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--mute)}
+.credits h2{font-size:clamp(44px,7vw,88px);margin:10px 0 12px}
+.credits p{color:#d9d4d0;max-width:520px;margin:0 auto}
+.credits .btns{justify-content:center}
+.roll{margin:56px auto 0;display:grid;gap:4px;font-size:14px;color:var(--mute);max-width:520px}
+.roll div{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.roll div span:first-child{text-align:right;text-transform:uppercase;letter-spacing:.15em;font-size:11.5px;padding-top:3px}
+.roll div span:last-child{text-align:left;color:#e8e4e0}
+.mail{display:block;margin-top:14px;color:var(--mute);font-size:14px}
+</style>
+<footer class="credits" id="credits"><div class="wrap">
+  <div class="k">Coming up next</div>
+  <h2>Your next campaign</h2>
+  <p>Open to performance marketing roles and projects across Southeast Asia and beyond. Let's talk about what you want to grow.</p>
+  <div class="btns">
+    <a class="btn play" href="mailto:sissisyahira77@gmail.com">Email me</a>
+    <a class="btn info" href="https://www.linkedin.com/in/sissi-athirah-syahira/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <span class="mail">sissisyahira77@gmail.com</span>
+  <div class="roll">
+    <div><span>Starring</span><span>Sissi Athirah Syahira</span></div>
+    <div><span>Role</span><span>Performance Marketing Specialist</span></div>
+    <div><span>Channels</span><span>Google · Meta · TikTok Ads</span></div>
+    <div><span>Analytics</span><span>GA4 · GTM · Looker Studio</span></div>
+    <div><span>Automation</span><span>GoHighLevel · Apify · AI workflows</span></div>
+    <div><span>Filmed in</span><span>Indonesia &amp; across Southeast Asia</span></div>
+  </div>
+</div></footer>
+
+<script>
+{
+  const top = [
+    ['20x','Peak ROAS from restructured Google &amp; Meta Ads funnels','Up to'],
+    ['+116%','Growth in new user and customer acquisition','Over 2 years'],
+    ['+64.1%','More MQLs from landing page redesign and A/B testing','Conversion'],
+    ['+30%','More organic search sessions from data-backed SEO','Organic'],
+    ['+25%','Higher sales closing rate','Sales'],
+    ['10%','Click-through rate, from sharper ad copy and testing','CTR'],
+    ['15%','Conversion rate across Google &amp; Meta campaigns','CVR']
+  ];
+  document.getElementById('topRail').innerHTML = top.map((t,i)=>`
+    <div class="top"><div class="rank">${i+1}</div><div class="tile"><div class="src">${t[2]}</div><div><div class="num">${t[0]}</div><div class="what">${t[1]}</div></div></div></div>`).join('');
+
+  const seasons = {
+    2:{title:'Daiki Media',meta:'Marketing and Project Executive · Kuala Lumpur, Malaysia (Remote) · July 2026 – Present',note:'Client brand names and campaign results are under NDA.',eps:[
+      ['Paid acquisition','Multi-Channel Paid Acquisition & Creative Briefing','Plan, launch and optimize Google, Meta and TikTok Ads acquisition campaigns; write creative briefs and run scalable AI-assisted video and static creative workflows for healthcare, regenerative medicine, public-sector and travel clients, within strict ad compliance policies.','#3a0d14'],
+      ['CRM automation','Funnel Optimization & CRM Automation','Design and test end-to-end CRM pipelines in GoHighLevel, with automated WhatsApp, SMS and email nurturing to reduce funnel drop-off and lift lead-to-customer conversion.','#0e2027'],
+      ['Social listening','Social Listening & Competitive Intelligence','Build automated social listening pipelines (Apify) across international markets to track sentiment, benchmark competitors and sharpen messaging.','#1c1230'],
+      ['Analytics','Campaign Analytics & Reporting','Build AI-assisted reporting workflows that unify Google, Meta and TikTok Ads data with CRM data into weekly performance insights and clear optimization priorities.','#2b1a0c'],
+      ['Stakeholders','Stakeholder Communication','Act as the English-language point of contact for 5 SEA accounts with the CEO; present performance reviews and turn funnel diagnostics into prioritized action plans.','#262626']]},
+    1:{title:'CV Yogitas Promosi',meta:'Digital Marketing Staff (B2B & B2C) · Bogor, West Java, Indonesia · January 2024 – July 2026',eps:[
+      ['Growth','Paid User Acquisition & Revenue Growth','Drove 116% growth in new user and customer acquisition, a 25% increase in sales closing rate, and up to 20x ROAS over two years by restructuring high-intent B2B and B2C Google Ads and Meta Ads funnels using GA4 attribution and auction insights.','#3a0d14'],
+      ['Conversion','Conversion & Experimentation','Increased MQLs by 64.1% through landing page UI/UX redesign, plus GTM and Meta Pixel tracking infrastructure.','#2b1a0c'],
+      ['A/B testing','A/B Testing & CRO','Executed A/B testing on ad creatives and landing pages, optimizing conversion rates and ad performance across Google and Meta to boost lead generation efficiency.','#3a0d14'],
+      ['SEO tools','SEO & Analysis Tools','Optimized SEO using Microsoft Clarity, SEMrush, Ahrefs, Google Search Console, Google Data Studio and Meta Ad Library to improve landing pages and analyze content strategy across campaigns and platforms.','#0e2027'],
+      ['Organic','Organic Growth','Delivered +30% organic search sessions via data-backed SEO and content strategy grounded in keyword gap analysis and competitive benchmarking (Google Trends). Managed Google Merchant Center and its reviews.','#173a2c'],
+      ['Paid media','Paid Media Management & KPI Tracking','Managed and optimized Google Ads and Meta Ads campaigns, with CTR at 10% and conversion rate at 15%, by refining ad copywriting and tracking CTR, CPC, CAC, CPL, CLTV and ROAS.','#1c1230'],
+      ['Budget','Budget Allocation & ROAS','Managed marketing budget across high-performing ad channels to maximize returns from new customer segments.','#3b2a10'],
+      ['Reporting','Reporting & Data Insights','Prepared and presented weekly, monthly and quarterly reports with recommendations; delivered customer data insights to the sales team and executive leadership.','#262626']]}
+  };
+  const esc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const seasonEl = document.getElementById('season');
+  const showSeason = s => {
+    const d = seasons[s];
+    seasonEl.innerHTML = `<div class="season-info"><h3>${esc(d.title)}</h3><div class="muted">${esc(d.meta)}</div>${d.note?`<div class="muted" style="font-style:italic">${esc(d.note)}</div>`:''}</div>` +
+      d.eps.map((e,i)=>`<div class="ep"><div class="n bebas">${i+1}</div><div class="thumb" style="--c1:${e[3]};--c2:#121214">${esc(e[0])}</div><div><h4>${esc(e[1])}</h4><p>${esc(e[2])}</p></div></div>`).join('');
+    document.querySelectorAll('.picker button').forEach(b=>b.setAttribute('aria-selected', b.dataset.s===String(s)));
+  };
+  document.querySelectorAll('.picker button').forEach(b=>b.addEventListener('click',()=>showSeason(b.dataset.s)));
+  showSeason(2);
+
+  const icon = {
+    health:'<path d="M105 60v70M70 95h70" stroke="#fff" stroke-opacity=".5" stroke-width="14" stroke-linecap="round"/>',
+    regen:'<path d="M80 40c50 30-50 70 0 100M130 40c-50 30 50 70 0 100" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none"/><path d="M88 62h34M88 90h34M88 118h34" stroke="#fff" stroke-opacity=".3" stroke-width="4"/>',
+    gov:'<path d="M55 80l50-30 50 30zM65 85v50M88 85v50M122 85v50M145 85v50M55 140h100" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none"/>',
+    travel:'<path d="M40 120c40-60 90-80 130-70" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="6 7" fill="none"/><path d="M150 40l25 12-25 12-6-8z" fill="#fff" fill-opacity=".6"/>',
+    factory:'<path d="M45 140V85l30 18V85l30 18V85l30 18V50h20v90z" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none" stroke-linejoin="round"/><path d="M140 42c4-10 14-12 20-6" stroke="#fff" stroke-opacity=".3" stroke-width="4" fill="none"/>',
+    b2b:'<rect x="55" y="65" width="45" height="70" rx="4" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none"/><rect x="110" y="45" width="45" height="90" rx="4" stroke="#fff" stroke-opacity=".45" stroke-width="5" fill="none"/>'
+  };
+  const posters = [
+    ['Healthcare','Compliant paid ads and lead funnels for clinics','health','#5a1420','#140a0c'],
+    ['Regenerative medicine','Creative briefs and acquisition within strict ad policies','regen','#123744','#0b1114'],
+    ['Public sector','Campaigns and content for public programmes','gov','#3b2a10','#120e09'],
+    ['Travel','Multi-market campaigns and competitive intelligence','travel','#173a2c','#0a120e'],
+    ['Manufacturing','B2B lead generation and Google &amp; Meta Ads funnels','factory','#3a3f46','#0f1012'],
+    ['B2B &amp; B2C','High-intent Google and Meta funnels','b2b','#2a1945','#0f0b16']
+  ];
+  document.getElementById('posterRail').innerHTML = posters.map(p=>`
+    <article class="poster" tabindex="0" style="--c1:${p[3]};--c2:${p[4]}"><div class="badge">S</div>
+      <svg viewBox="0 0 210 190" aria-hidden="true">${icon[p[2]]}</svg>
+      <div class="pt"><h3>${p[0]}</h3><p>${p[1]}</p></div></article>`).join('');
+
+  const kit = [
+    ['User Acquisition & Campaign Strategy',['User Acquisition (UA)','Campaign Planning & Optimization','Media Planning','A/B Testing & Experimentation','Creative Briefing','CRO','Performance Reporting','Competitive Benchmarking','Social Listening']],
+    ['Analytics, Automation & AI',['Looker Studio','Reporting Automation','AI Workflow Engineering','Prompt Engineering','AI Video Production','Apify','Web & Social Scraping','GoHighLevel CRM']],
+    ['Ad Platforms & Analytics Tools',['GA4','GTM','Meta Pixel','Google Ads (Search, PMax, Display)','Meta Ads','TikTok Ads','SEMrush','Google Search Console','Excel','PowerPoint']],
+    ['Hard Skills',['Microsoft Office','Microsoft Word','Microsoft Excel','Microsoft PowerPoint','Google Workspace','Google Ads','Meta Ads','Google Analytics','Google Tag Manager','Screaming Frog','Semrush','Google Data Studio','WordPress','E-commerce Marketing','Email Marketing','Adobe Creative','Canva']],
+    ['Soft Skills',['Tech-savvy','Data-driven','Leadership','Problem solving','Critical thinking','Detail-oriented','Adaptability','Teamwork','Communication']],
+    ['Languages',['Bahasa Indonesia (Native)','English (Professional Working Proficiency — TOEFL 593/677)']]
+  ];
+  document.getElementById('kit').innerHTML = kit.map(k=>`<div class="kit-card"><h3>${esc(k[0])}</h3><div class="chips">${k[1].map(c=>`<span class="chip">${esc(c)}</span>`).join('')}</div></div>`).join('');
+
+  // rail arrows
+  document.querySelectorAll('.rail-wrap').forEach(w=>{
+    const r = w.querySelector('.rail');
+    w.querySelector('.arrow.l').addEventListener('click',()=>r.scrollBy({left:-r.clientWidth*.8,behavior:'smooth'}));
+    w.querySelector('.arrow.r').addEventListener('click',()=>r.scrollBy({left:r.clientWidth*.8,behavior:'smooth'}));
+    r.tabIndex = 0;
+    r.addEventListener('keydown',e=>{ if(e.key==='ArrowRight') r.scrollBy({left:240,behavior:'smooth'}); if(e.key==='ArrowLeft') r.scrollBy({left:-240,behavior:'smooth'}); });
+  });
+
+  // billboard bars
+  const bars = document.getElementById('bars');
+  bars.innerHTML = [0,1,2,3,4,5,6,7].map(i=>{const h=80+i*70;return `<rect x="${760+i*105}" y="${900-h}" width="60" height="${h}"/>`}).join('');
+  const path = document.querySelector('.draw');
+  const len = path.getTotalLength();
+  path.style.strokeDasharray = len; path.style.strokeDashoffset = len;
+  path.style.transition = 'stroke-dashoffset 2.2s cubic-bezier(.3,.7,.2,1) 1.8s';
+
+  // nav solid on scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // intro
+  const intro = document.getElementById('intro');
+  const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  setTimeout(()=>{ intro.classList.add('done'); path.style.strokeDashoffset = 0; }, reduce ? 0 : 1700);
+  intro.addEventListener('click',()=>intro.classList.add('done'));
+}
+</script>
+</body>
+</html>
